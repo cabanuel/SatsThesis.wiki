@@ -21,6 +21,6 @@ Some of these packets have information about the data transfer in the payload
 * SRP - State of health response
 
 Reserved Ports:
-0 : ACK, REQ, UPL, MIS, SYN, FIN, CON this is the control port
-1 : State of Health port
-2 : Upload port
+* 0 : ACK, REQ, UPL, MIS, SYN, FIN, CON this is the control port
+* 1 : State of Health port
+* 2 : Upload port
